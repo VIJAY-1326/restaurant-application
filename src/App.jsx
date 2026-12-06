@@ -1,5 +1,5 @@
 
-import { BrowserRouter } from "react-router-dom";
+import { BrowserRouter, useLocation } from "react-router-dom";
 
 import Navbar from "./Components/Common/Navbar";
 import Footer from "./Components/Common/Footer";
@@ -14,6 +14,28 @@ import CartProvider from "./Context/CartContext";
 import WishlistProvider from "./Context/WishlistContext";
 import SidebarProvider from "./Context/SidebarContext";
 
+function AppShell() {
+  const location = useLocation();
+  const isAdminRoute = location.pathname.startsWith("/admin");
+
+  if (isAdminRoute) {
+    return <AppRoutes />;
+  }
+
+  return (
+    <>
+      <Navbar />
+      <IntroLoader />
+
+      <main>
+        <AppRoutes />
+      </main>
+
+      <Footer />
+    </>
+  );
+}
+
 function App() {
   return (
     <BrowserRouter basename={import.meta.env.BASE_URL}>
@@ -24,14 +46,7 @@ function App() {
           <CartProvider>
             <WishlistProvider>
               <SidebarProvider>
-                <Navbar />
-                <IntroLoader />
-
-                <main>
-                  <AppRoutes />
-                </main>
-
-                <Footer />
+                <AppShell />
               </SidebarProvider>
             </WishlistProvider>
           </CartProvider>

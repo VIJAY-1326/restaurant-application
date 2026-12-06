@@ -1,0 +1,119 @@
+.admin-theme-root {
+  --admin-bg: #080808;
+  --admin-bg-glow: radial-gradient(
+      circle at 82% 8%,
+      rgba(212, 175, 99, 0.065),
+      transparent 38%
+    ),
+    radial-gradient(
+      circle at 12% 90%,
+      rgba(212, 175, 99, 0.035),
+      transparent 40%
+    ),
+    #080808;
+  --admin-sidebar: radial-gradient(
+      circle at 30% 8%,
+      rgba(212, 175, 99, 0.055),
+      transparent 36%
+    ),
+    #0a0a09;
+  --admin-navbar: linear-gradient(
+    180deg,
+    rgba(15, 15, 14, 0.97),
+    rgba(10, 10, 10, 0.94)
+  );
+  --admin-card: #101010;
+  --admin-card-subtle: #161513;
+  --admin-text: #f5f1e8;
+  --admin-text-muted: rgba(245, 241, 232, 0.54);
+  --admin-border: rgba(245, 241, 232, 0.09);
+  --admin-accent: #d4af63;
+  --admin-accent-hover: #e5c985;
+  --admin-accent-soft: rgba(212, 175, 99, 0.11);
+  --admin-accent-border: rgba(212, 175, 99, 0.3);
+  --admin-btn-bg: #d4af63;
+  --admin-btn-text: #080808;
+  background: var(--admin-bg-glow);
+  color: var(--admin-text);
+  min-height: 100vh;
+  font-family: "DM Sans", sans-serif;
+}
+
+.admin-serif {
+  font-family: "Playfair Display", serif;
+}
+
+.admin-primary-btn {
+  background-color: var(--admin-btn-bg);
+  color: var(--admin-btn-text);
+  border: 1px solid #d4af63;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.admin-primary-btn:hover {
+  background-color: #e5c985;
+  box-shadow: 0 10px 24px rgba(212, 175, 99, 0.18);
+}
+
+/* Signature RESTAURA Double-Ring Logo Mark */
+.admin-logo-mark {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(218, 186, 123, 0.48);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 50% 35%,
+    rgba(218, 186, 123, 0.15),
+    rgba(218, 186, 123, 0.03) 65%
+  );
+  color: #daba7b;
+  flex-shrink: 0;
+}
+
+.admin-logo-mark::before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border: 1px solid rgba(218, 186, 123, 0.15);
+  border-radius: 50%;
+}
+
+.admin-logo-mark span {
+  position: relative;
+  z-index: 2;
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.admin-theme-root input:focus-visible,
+.admin-theme-root select:focus-visible,
+.admin-theme-root textarea:focus-visible,
+.admin-theme-root button:focus-visible,
+.admin-theme-root a:focus-visible {
+  outline: 2px solid #d4af63;
+  outline-offset: 2px;
+}
+
+.admin-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.admin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.admin-scroll::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 99, 0.22);
+  border-radius: 999px;
+}
+
+.admin-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 99, 0.45);
+}

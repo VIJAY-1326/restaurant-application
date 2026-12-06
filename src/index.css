@@ -3,6 +3,8 @@
 
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.admin-dark, .admin-dark *));
+
 @theme {
   --font-sans: "DM Sans", sans-serif;
   --font-serif: "Playfair Display", serif;
